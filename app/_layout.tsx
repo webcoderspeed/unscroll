@@ -1,3 +1,4 @@
+import React from 'react';
 import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
@@ -17,6 +18,9 @@ export default function RootLayout() {
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
+        <Stack.Screen name="auth" options={{ title: 'Sign in' }} />
+        <Stack.Screen name="sign-in" options={{ title: 'Sign in' }} />
+        <Stack.Screen name="sign-up" options={{ title: 'Create account' }} />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>

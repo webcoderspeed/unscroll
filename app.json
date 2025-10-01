@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyDkTiUdmIKN5AJVQCv_fpg1nrtFEHZPHVg",
+      "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "unscroll-500f4.firebaseapp.com",
+      "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "unscroll-500f4",
+      "EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET": "unscroll-500f4.firebasestorage.app",
+      "EXPO_PUBLIC_FIREBASE_APP_ID": "1:52067958133:web:36b84a2315553b7550673c"
     }
   }
 }
